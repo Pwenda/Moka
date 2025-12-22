@@ -9,13 +9,16 @@ import SwiftUI
 
 struct ContentView: View {
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, la team")
+        ZStack {
+            Color.white
+                .ignoresSafeArea()
+            
+            Image("LoginLogo")
+                .resizable()
+                .scaledToFit()
+                .frame(width: 350, height: 150)
+                .padding(.bottom, 60)
         }
-        .padding()
     }
 }
 
