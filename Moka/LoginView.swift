@@ -43,16 +43,59 @@ struct LoginView: View {
                         .foregroundColor(.gray)
                         .padding(.leading, 4)
                     HStack{
-                        TextField("*********", text: $password)
-                            .padding()
-                            .frame(width: 300, height: 50)
-                            .font(.system(size: 16))
-                            .autocapitalization(.none)
-                            .keyboardType(.emailAddress)
-                            .border(.black)
+                        if showPassword {
+                            TextField("*********", text: $password)
+                                .padding()
+                                .font(.system(size: 16))
+                                .autocapitalization(.none)
+                                .keyboardType(.default)
+                        } else {
+                            SecureField("*********", text: $password)
+                                .padding()
+                                .font(.system(size: 16))
+                                .autocapitalization(.none)
+                        }
+                        
+                        Button(action: {
+                            showPassword.toggle()
+                        }) {
+                            Image(systemName: showPassword ? "eye.slash.fill" : "eye.fill")
+                                .foregroundColor(.gray)
+                                .padding(.trailing, 12)
+                        }
                     }
+                    .frame(width: 300, height: 50)
+                    .overlay(
+                        RoundedRectangle(cornerRadius: 0)
+                            .stroke(Color.black, lineWidth: 1)
+                    )
                 }
-                Spacer()
+                VStack {
+                    Button(action: {
+                        stayConnected.toggle()
+                    }) {
+                        HStack(spacing: 8) {
+                            Image(systemName: stayConnected ? "checkmark.square.fill" : "square")
+                                .foregroundColor(stayConnected ? Color(red: 0.2, green: 0.4, blue: 0.3) : .gray)
+                                .font(.system(size: 20))
+                                            
+                            Text("Rester connecté")
+                                .font(.system(size: 16))
+                                .foregroundColor(.black)
+                        }
+                    }
+                    Spacer()
+                }
+                .padding(.horizontal, 40)
+                .padding(.top, 16)
+                Button(action: {
+                    
+                }) {
+                    Text("Mot de passe oublié ?")
+                        .font(.system(size: 14))
+                        .foregroundColor(.gray)
+                }
+                .padding(.top, 12)
                 .padding()
                 Button("Se connecter"){
                     
@@ -78,7 +121,7 @@ struct LoginView: View {
                     .foregroundColor(.black)
             }
         }
-    .padding(.bottom, 40)
+    .padding(.bottom, 90)
     }
 }
 
