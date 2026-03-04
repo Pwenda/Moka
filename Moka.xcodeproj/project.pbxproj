@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		B53C93C42F58389400265DAA /* ProfilView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B53C93C32F58389400265DAA /* ProfilView.swift */; };
 		B55357462EF9F46F006BE692 /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B55357452EF9F46F006BE692 /* LoginView.swift */; };
 		B55357482EFAC095006BE692 /* LogoView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B55357472EFAC095006BE692 /* LogoView.swift */; };
 		B553574A2EFACB17006BE692 /* SignInView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B55357492EFACB17006BE692 /* SignInView.swift */; };
@@ -37,6 +38,7 @@
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
+		B53C93C32F58389400265DAA /* ProfilView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfilView.swift; sourceTree = "<group>"; };
 		B55357452EF9F46F006BE692 /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
 		B55357472EFAC095006BE692 /* LogoView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LogoView.swift; sourceTree = "<group>"; };
 		B55357492EFACB17006BE692 /* SignInView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignInView.swift; sourceTree = "<group>"; };
@@ -105,6 +107,7 @@
 				B5EAB14D2EAA331C00AE1581 /* ContentView.swift */,
 				B5EAB14F2EAA331F00AE1581 /* Assets.xcassets */,
 				B5EAB1512EAA331F00AE1581 /* Moka.entitlements */,
+				B53C93C32F58389400265DAA /* ProfilView.swift */,
 				B5EAB1522EAA331F00AE1581 /* Preview Content */,
 				B55357452EF9F46F006BE692 /* LoginView.swift */,
 				B55357472EFAC095006BE692 /* LogoView.swift */,
@@ -270,6 +273,7 @@
 			files = (
 				B55357462EF9F46F006BE692 /* LoginView.swift in Sources */,
 				B55357482EFAC095006BE692 /* LogoView.swift in Sources */,
+				B53C93C42F58389400265DAA /* ProfilView.swift in Sources */,
 				B5EAB14E2EAA331C00AE1581 /* ContentView.swift in Sources */,
 				B5EAB14C2EAA331C00AE1581 /* MokaApp.swift in Sources */,
 				B553574A2EFACB17006BE692 /* SignInView.swift in Sources */,
