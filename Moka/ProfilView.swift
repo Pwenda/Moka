@@ -3,19 +3,18 @@ import SwiftUI
 struct ProfilView: View {
     var body: some View {
         ZStack {
-            Color.white.ignoresSafeArea()
-            
+            Color(red: 0.929, green: 0.929, blue: 0.929).ignoresSafeArea()
             VStack(spacing: 20) {
                 
                 HStack(alignment: .top, spacing: 75) {
                     Image("notification")
-                    Image("LoginLogo")
+                    Image("logo")
                         .resizable()
                         .scaledToFit()
                         .frame(width: 150)
+                        .padding(.top, -50)
                     Image("settings")
                 }
-                .padding(.top, 5)
                 
                 HStack(alignment: .top) {
                     Image("profil")
@@ -46,6 +45,9 @@ struct ProfilView: View {
                 
                 Spacer()
             }
+        }
+        HStack{
+            
         }
     }
 }
