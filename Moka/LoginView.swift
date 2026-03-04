@@ -15,6 +15,11 @@ struct LoginView: View {
                     .scaledToFill()
                     .frame(width: 400, height: 200)
                     .padding(80)
+                    .offset(y: 20)
+                    .mask(
+                        Rectangle()
+                            .padding(.bottom, 20)
+                    )
                 
                 Text("Connexion")
                     .font(.system(size: 32, weight: .medium))
