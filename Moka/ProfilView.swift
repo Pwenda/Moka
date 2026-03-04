@@ -13,6 +13,7 @@ struct ProfilView: View {
                         .scaledToFit()
                         .frame(width: 150)
                         .padding(.top, -50)
+                        .padding(.bottom, -30)
                     Image("settings")
                 }
                 
@@ -36,7 +37,6 @@ struct ProfilView: View {
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(.horizontal)
                 
-                // ── Boutons ──
                 VStack(spacing: 15) {
                     ProfilButton(icon: "favorite", label: "Mes favoris")
                     ProfilButton(icon: "book",     label: "Mes recettes")
@@ -47,7 +47,8 @@ struct ProfilView: View {
             }
         }
         HStack{
-            
+            Color.white
+                .frame(height: 50)
         }
     }
 }
